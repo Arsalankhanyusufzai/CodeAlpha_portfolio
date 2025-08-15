@@ -61,8 +61,8 @@ portfolio-site/
 
 ## 📬 Contact Information
 
-- 📧 Email: anshika.srivastava2203@gmail.com  
-- 🔗 LinkedIn: [www.linkedin.com/feed/update/urn:li:ugcPost:7362178181723811840](https://www.linkedin.com/feed/update/urn:li:ugcPost:7362178181723811840/)
+- 📧 Email: khanarsalan1459@gmail.com  
+- 🔗 LinkedIn: [www.linkedin.com/in/arsalan-khan-220039320](https://www.linkedin.com/in/arsalan-khan-220039320/)
 
 ---
 
@@ -77,7 +77,7 @@ portfolio-site/
 
 2. Push to GitHub:
    ```
-   git remote add origin https://github.com/Anshika22-03/CodeAlpha_Portfolio.git
+   git remote add origin https://github.com/Arsalankhanyusufzai/CodeAlpha_portfolio
    git push -u origin main
    ```
 
